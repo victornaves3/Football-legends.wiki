@@ -2,7 +2,7 @@
 <html>
     <head>
         <meta charset="UTF-8">
-        <title>Produtos - Barbearia Alura</title>
+        <title>Produtos - Football Legend</title>
         <link rel="stylesheet" href="produtos.css">
     </head>
     <body>
